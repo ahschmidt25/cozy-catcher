@@ -1,6 +1,6 @@
 # Cozy Catcher
 
-A cute & cozy 2D arcade game where you catch fallingcozy items and dodge the
+A cute & cozy 2D arcade game where you catch falling cozy items in a coffee mug and dodge the
 non-cozy items.
 
 ## Features
@@ -14,3 +14,4 @@ non-cozy items.
 ## Built with
 - Unity (C#)
 - VS Code
+- Art done by drawing then perfected with AI (Chat GPT)

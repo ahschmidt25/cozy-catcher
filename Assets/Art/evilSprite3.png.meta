@@ -1,0 +1,1211 @@
+fileFormatVersion: 2
+guid: 759cd0a32410b4587947c174c63f1918
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3292419517473658715
+    second: evilSprite3_0
+  - first:
+      213: 1863877839529455280
+    second: evilSprite3_1
+  - first:
+      213: -1975136160669847412
+    second: evilSprite3_2
+  - first:
+      213: -2425958873048407100
+    second: evilSprite3_3
+  - first:
+      213: 1363867594406229334
+    second: evilSprite3_4
+  - first:
+      213: -8232780574853059616
+    second: evilSprite3_5
+  - first:
+      213: -5501934358908403750
+    second: evilSprite3_6
+  - first:
+      213: -282898521480085456
+    second: evilSprite3_7
+  - first:
+      213: -5285445550042053344
+    second: evilSprite3_8
+  - first:
+      213: -439036551050606285
+    second: evilSprite3_9
+  - first:
+      213: 8501642591402680684
+    second: evilSprite3_10
+  - first:
+      213: -4903385690737979766
+    second: evilSprite3_11
+  - first:
+      213: 6730684064433768177
+    second: evilSprite3_12
+  - first:
+      213: -3900342867866472807
+    second: evilSprite3_13
+  - first:
+      213: 3258022312545943214
+    second: evilSprite3_14
+  - first:
+      213: -5621862396843438814
+    second: evilSprite3_15
+  - first:
+      213: -5436513676381835487
+    second: evilSprite3_16
+  - first:
+      213: -3575136697340246088
+    second: evilSprite3_17
+  - first:
+      213: 6454724042586464932
+    second: evilSprite3_18
+  - first:
+      213: 7819805382981350002
+    second: evilSprite3_19
+  - first:
+      213: -6068352473605567477
+    second: evilSprite3_20
+  - first:
+      213: -5267635847065017218
+    second: evilSprite3_21
+  - first:
+      213: -3903344658297625080
+    second: evilSprite3_22
+  - first:
+      213: -5306981958043083945
+    second: evilSprite3_23
+  - first:
+      213: 8973130839927907677
+    second: evilSprite3_24
+  - first:
+      213: 8088621452316353120
+    second: evilSprite3_25
+  - first:
+      213: -2001934802879591307
+    second: evilSprite3_26
+  - first:
+      213: -429417747981757851
+    second: evilSprite3_27
+  - first:
+      213: -2834677227802798971
+    second: evilSprite3_28
+  - first:
+      213: 7505255086413681541
+    second: evilSprite3_29
+  - first:
+      213: -2107371703415008385
+    second: evilSprite3_30
+  - first:
+      213: 4720235070205542602
+    second: evilSprite3_31
+  - first:
+      213: -5548450976379137395
+    second: evilSprite3_32
+  - first:
+      213: 1474822022947945514
+    second: evilSprite3_33
+  - first:
+      213: 1449455752171146342
+    second: evilSprite3_34
+  - first:
+      213: -3653699216283998045
+    second: evilSprite3_35
+  - first:
+      213: 2790425810734949254
+    second: evilSprite3_36
+  - first:
+      213: -902843186055375098
+    second: evilSprite3_37
+  - first:
+      213: 2081617949925609814
+    second: evilSprite3_38
+  - first:
+      213: 7567757259904246553
+    second: evilSprite3_39
+  - first:
+      213: 6500258532417791553
+    second: evilSprite3_40
+  - first:
+      213: 5868496427861076784
+    second: evilSprite3_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1700
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: evilSprite3_0
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1116
+        width: 26
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a86b6194e9fe42d0800000000000000
+      internalID: -3292419517473658715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_1
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 1123
+        height: 1218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be20e11503ddd910800000000000000
+      internalID: 1863877839529455280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_2
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1205
+        width: 45
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80be386028e694e0800000000000000
+      internalID: -1975136160669847412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_3
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1189
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c32e3c1243455ed0800000000000000
+      internalID: -2425958873048407100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_4
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1166
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655ff3dd95e6de210800000000000000
+      internalID: 1363867594406229334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_5
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1172
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eba522bfa94fbd80800000000000000
+      internalID: -8232780574853059616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_6
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1160
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf7fbfd9d335a3b0800000000000000
+      internalID: -5501934358908403750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_7
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1162
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03042b72b41f21cf0800000000000000
+      internalID: -282898521480085456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_8
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 990
+        width: 120
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0250316964356a6b0800000000000000
+      internalID: -5285445550042053344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_9
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1090
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339473b359a38e9f0800000000000000
+      internalID: -439036551050606285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_10
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1078
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6163eba4e6ebf570800000000000000
+      internalID: 8501642591402680684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_11
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1078
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e44da81bca3fbb0800000000000000
+      internalID: -4903385690737979766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_12
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 1051
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f605f3fe71386d50800000000000000
+      internalID: 6730684064433768177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_13
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 1060
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e279a93d23fd9c0800000000000000
+      internalID: -3900342867866472807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_14
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1060
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaef8911802d63d20800000000000000
+      internalID: 3258022312545943214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_15
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 994
+        width: 32
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d450c9fe12bf1b0800000000000000
+      internalID: -5621862396843438814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_16
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1046
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f25be7d9f9d84b0800000000000000
+      internalID: -5436513676381835487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_17
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1038
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7429b9d10926ec0800000000000000
+      internalID: -3575136697340246088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_18
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1048
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a22a817159c39950800000000000000
+      internalID: 6454724042586464932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_19
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 1045
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2727a419097858c60800000000000000
+      internalID: 7819805382981350002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_20
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1036
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c80e6a391e8cba0800000000000000
+      internalID: -6068352473605567477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_21
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1019
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7463913b1995e6b0800000000000000
+      internalID: -5267635847065017218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_22
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 803
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806604ec6b884d9c0800000000000000
+      internalID: -3903344658297625080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_23
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 833
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b5f69d600d956b0800000000000000
+      internalID: -5306981958043083945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_24
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 730
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55610d05f6f68c70800000000000000
+      internalID: 8973130839927907677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_25
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 744
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062abe30b5e804070800000000000000
+      internalID: 8088621452316353120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 489
+        width: 55
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cceda47e2b734e0800000000000000
+      internalID: -2001934802879591307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_27
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 429
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5629c4755d66a0af0800000000000000
+      internalID: -429417747981757851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_28
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 460
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584dcef741439a8d0800000000000000
+      internalID: -2834677227802798971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_29
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 192
+        width: 60
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583916e8cb5082860800000000000000
+      internalID: 7505255086413681541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_30
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 130
+        width: 39
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f731d30e99c11c2e0800000000000000
+      internalID: -2107371703415008385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_31
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 224
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac041f799c4a18140800000000000000
+      internalID: 4720235070205542602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_32
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 198
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d829043eb31fff2b0800000000000000
+      internalID: -5548450976379137395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_33
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 159
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c3cb0e0de977410800000000000000
+      internalID: 1474822022947945514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_34
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 156
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ccec9b3508d1410800000000000000
+      internalID: 1449455752171146342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_35
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 160
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8e441cbe37b4dc0800000000000000
+      internalID: -3653699216283998045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_36
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 150
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68320f49d7599b620800000000000000
+      internalID: 2790425810734949254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_37
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 156
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607994fd7e47873f0800000000000000
+      internalID: -902843186055375098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_38
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 150
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651946f1f7463ec10800000000000000
+      internalID: 2081617949925609814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_39
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 115
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913e9f6d123160960800000000000000
+      internalID: 7567757259904246553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_40
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 63
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146e6f402be853a50800000000000000
+      internalID: 6500258532417791553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: evilSprite3_41
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 7
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03bee449866117150800000000000000
+      internalID: 5868496427861076784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      evilSprite3_0: -3292419517473658715
+      evilSprite3_1: 1863877839529455280
+      evilSprite3_10: 8501642591402680684
+      evilSprite3_11: -4903385690737979766
+      evilSprite3_12: 6730684064433768177
+      evilSprite3_13: -3900342867866472807
+      evilSprite3_14: 3258022312545943214
+      evilSprite3_15: -5621862396843438814
+      evilSprite3_16: -5436513676381835487
+      evilSprite3_17: -3575136697340246088
+      evilSprite3_18: 6454724042586464932
+      evilSprite3_19: 7819805382981350002
+      evilSprite3_2: -1975136160669847412
+      evilSprite3_20: -6068352473605567477
+      evilSprite3_21: -5267635847065017218
+      evilSprite3_22: -3903344658297625080
+      evilSprite3_23: -5306981958043083945
+      evilSprite3_24: 8973130839927907677
+      evilSprite3_25: 8088621452316353120
+      evilSprite3_26: -2001934802879591307
+      evilSprite3_27: -429417747981757851
+      evilSprite3_28: -2834677227802798971
+      evilSprite3_29: 7505255086413681541
+      evilSprite3_3: -2425958873048407100
+      evilSprite3_30: -2107371703415008385
+      evilSprite3_31: 4720235070205542602
+      evilSprite3_32: -5548450976379137395
+      evilSprite3_33: 1474822022947945514
+      evilSprite3_34: 1449455752171146342
+      evilSprite3_35: -3653699216283998045
+      evilSprite3_36: 2790425810734949254
+      evilSprite3_37: -902843186055375098
+      evilSprite3_38: 2081617949925609814
+      evilSprite3_39: 7567757259904246553
+      evilSprite3_4: 1363867594406229334
+      evilSprite3_40: 6500258532417791553
+      evilSprite3_41: 5868496427861076784
+      evilSprite3_5: -8232780574853059616
+      evilSprite3_6: -5501934358908403750
+      evilSprite3_7: -282898521480085456
+      evilSprite3_8: -5285445550042053344
+      evilSprite3_9: -439036551050606285
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

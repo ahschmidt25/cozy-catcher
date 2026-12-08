@@ -119,6 +119,61 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &330395349
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 330395350}
+  - component: {fileID: 330395351}
+  m_Layer: 0
+  m_Name: Spawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &330395350
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330395349}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.05941, y: 0.34719, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &330395351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330395349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b63427a233e046289df4d0b828e7cc9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Spawner
+  itemPrefab: {fileID: 7973396921098325551, guid: 7911f7272a983482d842d80f20653dd8, type: 3}
+  itemSprites:
+  - {fileID: 21300000, guid: 0494ca87bface4f179daf61820e08ac7, type: 3}
+  - {fileID: 21300000, guid: 740a157d3280c450198c5535f974a7ec, type: 3}
+  - {fileID: 21300000, guid: 16da44c757cab4ab3be3ddd3083fe25a, type: 3}
+  - {fileID: 21300000, guid: 414675864688f4f3dbc4d0035c511dad, type: 3}
+  - {fileID: 21300000, guid: ced5d2647b0ef45aea749ce3115ce906, type: 3}
+  - {fileID: 21300000, guid: 35c9c8693dcbe44038d94d6e04bf82ab, type: 3}
+  - {fileID: 21300000, guid: 7d9e255da1c724f97af1db30080f6d4d, type: 3}
+  spawnInterval: 1
+  edgePadding: 0.5
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -566,3 +621,4 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 926775328}
   - {fileID: 1035181260}
+  - {fileID: 330395350}

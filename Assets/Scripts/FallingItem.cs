@@ -3,6 +3,7 @@ using UnityEngine;
 public class FallingItem : MonoBehaviour
 {
     [SerializeField] private float fallSpeed = 3f;
+    [SerializeField] private int points = 1;
 
     void Update()
     {
@@ -19,6 +20,7 @@ public class FallingItem : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             Destroy(gameObject);
+            GameManager.Instance.AddScore(points);
         }
     }
 }

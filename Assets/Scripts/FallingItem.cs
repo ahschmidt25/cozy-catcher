@@ -4,6 +4,7 @@ public class FallingItem : MonoBehaviour
 {
     [SerializeField] private float fallSpeed = 3f;
     [SerializeField] private int points = 1;
+    [SerializeField] private bool isBad = false;
 
     void Update()
     {

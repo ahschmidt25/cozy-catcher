@@ -3,6 +3,10 @@
 A cute & cozy 2D arcade game where you catch falling cozy items in a coffee mug and dodge the
 non-cozy items.
 
+## Game Play
+There are 7 "friendly" sprites and 3 "evil sprites. Catching a friendly sprite counts for 1 point. 
+Catching an evil sprite ends the game.
+
 ## Features
 - Player movement
 - Falling items and catching

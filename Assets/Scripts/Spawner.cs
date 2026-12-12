@@ -6,6 +6,8 @@ public class Spawner : MonoBehaviour
     [SerializeField] private Sprite[] itemSprites;
     [SerializeField] private float spawnInterval = 1f;
     [SerializeField] private float edgePadding = 0.5f;
+    [SerializeField] private Sprite[] badSprites;
+    [SerializeField, Range(0f, 1f)] private float badChance = 0.2f;
 
     private float timer;
 
@@ -31,8 +33,12 @@ public class Spawner : MonoBehaviour
 
         if (itemSprites.Length > 0)
         {
-            int index = Random.Range(0, itemSprites.Length);
-            item.GetComponent<SpriteRenderer>().sprite = itemSprites[index];
+            bool isBad = badSprites.Length > 0 && Random.value < badChance;
+            Sprite[] pool = isBad ? badSprites : itemSprites;
+
+            int index = Random.Range(0, pool.Length);
+            item.GetComponent<SpriteRenderer>().sprite = pool[index];
+            item.GetComponent<FallingItem>().SetBad(isBad);
         }
     }
 }

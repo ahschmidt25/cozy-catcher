@@ -15,13 +15,26 @@ public class FallingItem : MonoBehaviour
             Destroy(gameObject);
         }
     }
+
+    public void SetBad(bool bad)
+    {
+        isBad = bad;
+    }
     
-        void OnTriggerEnter2D(Collider2D other)
+    void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Player"))
         {
+            if (isBad)
+            {
+                GameManager.Instance.GameOver();
+            }
+            else
+            {
+                GameManager.Instance.AddScore(points);
+            }
+
             Destroy(gameObject);
-            GameManager.Instance.AddScore(points);
         }
     }
 }

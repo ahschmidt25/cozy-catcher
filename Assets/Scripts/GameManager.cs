@@ -29,4 +29,10 @@ public class GameManager : MonoBehaviour
     {
         scoreText.text = "Score: " + score;
     }
+
+    public void GameOver()
+    {
+        Time.timeScale = 0f;
+        Debug.Log("Game Over");
+    }
 }

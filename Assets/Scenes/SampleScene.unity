@@ -277,6 +277,11 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 7d9e255da1c724f97af1db30080f6d4d, type: 3}
   spawnInterval: 1
   edgePadding: 0.5
+  badSprites:
+  - {fileID: 21300000, guid: b7f10efee438d44a38a1999364c3f07b, type: 3}
+  - {fileID: 21300000, guid: bcb96055b179f4bc69fbb12d169981f3, type: 3}
+  - {fileID: 21300000, guid: 759cd0a32410b4587947c174c63f1918, type: 3}
+  badChance: 0.2
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0

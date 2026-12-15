@@ -8,9 +8,9 @@ There are 7 "friendly" sprites and 3 "evil sprites. Catching a friendly sprite c
 Catching an evil sprite ends the game.
 
 ## Features
-- Player movement
+- side to side player movement
 - Falling items and catching
-- Score and lives
+- Score
 - Game over and restart
 - Increasing difficulty
 - High score saving
